@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+results/
+results_box/
+data_box64*/
+*.zip
+*.pt
+frontend/node_modules/
